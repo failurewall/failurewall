@@ -1,13 +1,13 @@
 inThisBuild(List(
   organization := "com.okumin",
-  homepage := Some(url("https://github.com/failurewall/failurewall")),
-  licenses := List("Apache-2.0" -> url("http://www.apache.org/licenses/LICENSE-2.0")),
+  homepage := Some(uri("https://github.com/failurewall/failurewall")),
+  licenses := List("Apache-2.0" -> uri("http://www.apache.org/licenses/LICENSE-2.0")),
   developers := List(
     Developer(
       id = "okumin",
       name = "okumin",
       email = "git@okumin.com",
-      url = url("https://okumin.com/")
+      url = uri("https://okumin.com/")
     )
   )
 ))
