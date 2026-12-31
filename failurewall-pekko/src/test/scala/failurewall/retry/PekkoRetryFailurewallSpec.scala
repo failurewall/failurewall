@@ -2,7 +2,7 @@ package failurewall.retry
 
 import failurewall.test.{PekkoSpec, BodyPromise, TestHelper}
 import java.util.concurrent.atomic.AtomicInteger
-import org.mockito.ArgumentMatchers._
+import org.mockito.ArgumentMatchers
 import org.mockito.Mockito._
 import org.scalacheck.Gen
 import org.scalatestplus.mockito.MockitoSugar
@@ -22,7 +22,7 @@ class PekkoRetryFailurewallSpec extends PekkoSpec with MockitoSugar {
 
   private def mockedStrategy(duration: FiniteDuration = 0.millis): BackoffStrategy = {
     val strategy = mock[BackoffStrategy]
-    when(strategy.nextDelay(any[Int])).thenReturn(duration)
+    when(strategy.nextDelay(ArgumentMatchers.any[Int])).thenReturn(duration)
     strategy
   }
 
